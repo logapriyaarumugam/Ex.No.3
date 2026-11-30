@@ -1,33 +1,106 @@
-# Ex.No.3-Scenario-Based Report Development Utilizing Diverse Prompting Techniques for the the following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.
 
-### DATE:                                                                            
-### REGISTER NUMBER : 
-### Aim: To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
+# EX.NO.3 – Scenario-Based Report Development Using Diverse Prompting Techniques
 
-### Explanation - Any one use case from Unit 5 and generate the report for that with the unit 2 Prompt type
-Procedure:
-1.	Straightforward Prompts:
-    - •	"Define photosynthesis in one sentence."
-    - 	"List three advantages of electric vehicles."
+## DATE:30.11.2026
+ 
+## REGISTER NUMBER:212225040202
 
- 3.	Tabular Format Prompting:
-     •	"Compare and contrast AC and DC current in a table."
-     •	"Provide a table listing five programming languages, their paradigms, and one use case each."
-3. Preceding Question Prompting:
-    •	"Why is climate change a global concern? Explain how greenhouse gases contribute to global warming."
-    •	"How do vaccines work? Describe the process of immunization in simple terms."
-4. Missing Word Prompting:
-   •	"The capital of France is ____."
-  •	"In photosynthesis, plants absorb sunlight to produce ____."
+## AIM
 
+To create and evaluate prompts using four different prompt engineering techniques: Straightforward Prompting, Tabular Format Prompting, Preceding Question Prompting, and Missing Word Prompting.
 
-### Conclusion 
+## EXPLANATION
 
+### Use Case: Effective Communication – Guidance for Interviews
 
-Result: The various types of Prompts are executed successfully with generated the report.
+Effective communication plays an important role in job interviews. Candidates should express their ideas clearly, answer questions confidently, and maintain a professional attitude.
 
+Prompt engineering helps students prepare for interviews by generating common interview questions, organizing communication tips, improving answers, and practising professional conversations.
 
+## PROCEDURE
 
+### 1. STRAIGHTFORWARD PROMPTING
 
-# Result: Thus the Prompts were exected succcessfully.
+**Prompt:**
 
+"List five important communication skills required to perform well in a job interview. Explain each skill in simple English."
+
+**MODEL OUTPUT:**
+
+Five important communication skills required for a successful interview are:
+
+1. **Clear Communication:** Express ideas in a simple and understandable manner.
+2. **Active Listening:** Listen carefully to the interviewer's questions before answering.
+3. **Body Language:** Maintain eye contact and use appropriate gestures.
+4. **Confidence:** Answer questions with confidence and a positive attitude.
+5. **Professional Language:** Use polite words and maintain a respectful tone.
+
+These skills help candidates create a positive impression during interviews.
+
+### 2. TABULAR FORMAT PROMPTING
+
+**Prompt:**
+
+"Create a table showing five common interview communication skills, their importance, and an example of how to use each skill during an interview."
+
+**MODEL OUTPUT:**
+
+| Communication Skill | Importance | Example |
+|---|---|---|
+| Active Listening | Understands the question clearly | Listen carefully before answering |
+| Eye Contact | Shows confidence | Maintain natural eye contact |
+| Clear Speaking | Makes answers understandable | Use simple and clear sentences |
+| Positive Body Language | Creates a good impression | Sit properly and smile |
+| Professional Language | Shows respect | Use polite and formal words |
+
+The table helps students understand different communication skills and their practical use in interviews.
+
+### 3. PRECEDING QUESTION PROMPTING
+
+**Prompt:**
+
+"What are the common mistakes candidates make during job interviews? Based on these mistakes, provide five suggestions to improve communication and help candidates perform better in interviews."
+
+**MODEL OUTPUT:**
+
+Common interview mistakes include giving unclear answers, interrupting the interviewer, avoiding eye contact, speaking too fast, and using informal language.
+
+Suggestions to improve interview communication:
+
+1. Prepare answers for commonly asked interview questions.
+2. Listen carefully and understand the question before responding.
+3. Maintain proper eye contact and positive body language.
+4. Speak slowly and clearly without unnecessary words.
+5. Use professional language and remain polite throughout the interview.
+
+By avoiding these mistakes, candidates can improve their confidence and communication skills.
+
+### 4. MISSING WORD PROMPTING
+
+**Prompt:**
+
+"Complete the following sentences by filling in the missing words related to interview communication:
+
+1. Good communication helps candidates express their ideas ______.
+2. Maintaining eye contact shows ______ during an interview.
+3. Listening carefully is known as active ______.
+4. Candidates should use ______ language while speaking to interviewers.
+5. Proper body language creates a positive ______."
+
+**MODEL OUTPUT:**
+
+1. Clearly
+2. Confidence
+3. Listening
+4. Professional
+5. Impression
+
+Missing Word Prompting helps students understand important interview communication terms and improve their knowledge through sentence completion.
+
+## CONCLUSION
+
+The four prompting techniques were applied successfully to the use case of Effective Communication: Guidance for Interviews. Each technique generated different types of responses. Straightforward Prompting provided direct information, Tabular Format Prompting organized the content, Preceding Question Prompting generated suggestions based on an initial question, and Missing Word Prompting helped complete important sentences.
+
+## RESULT
+
+Thus, the four types of prompts – Straightforward Prompting, Tabular Format Prompting, Preceding Question Prompting, and Missing Word Prompting – were executed successfully, and the report was generated using the selected interview communication use case.
